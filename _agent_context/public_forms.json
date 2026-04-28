@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "mitarbeiter",
+      "app_id": "69f098cfd100676540867cc9",
+      "path": "/rest/apps/69f098cfd100676540867cc9/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "personalnummer",
+        "email",
+        "telefon"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter — Formular"
+    },
+    {
+      "entity": "schichttypen",
+      "app_id": "69f098d0565c3ad07c48f68f",
+      "path": "/rest/apps/69f098d0565c3ad07c48f68f/records",
+      "allowed_fields": [
+        "schichtname",
+        "startzeit",
+        "endzeit",
+        "beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Schichttypen — Formular"
+    },
+    {
+      "entity": "schichtplan",
+      "app_id": "69f098cedfd92dba329dae68",
+      "path": "/rest/apps/69f098cedfd92dba329dae68/records",
+      "allowed_fields": [
+        "datum",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Schichtplan — Formular"
+    }
+  ]
+}

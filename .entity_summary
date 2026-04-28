@@ -1,0 +1,5 @@
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], personalnummer[string/text], email[string/email], telefon[string/tel]
+- Schichttypen (schichttypen): schichtname[string/text], startzeit[string/text], endzeit[string/text], beschreibung[string/textarea]
+- Schichtplan (schichtplan): datum[date/date], mitarbeiter[applookup/select], schichttyp[applookup/select], notizen[string/textarea]
+  → mitarbeiter links to app_id 69f098cfd100676540867cc9
+  → schichttyp links to app_id 69f098d0565c3ad07c48f68f
